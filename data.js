@@ -1,73 +1,46 @@
-// ─── APP DATA ─────────────────────────────────────
-// Edit this file to add/remove/update your apps.
-// Replace GitHub links and screenshot paths with your own.
-
 const APPS = [
   {
     id: "calculator",
-    name: "Kotlin Calc",
-    icon: "🧮",
-    tagline: "Clean, fast & beautiful calculator",
-    description: "A modern calculator app built with Kotlin featuring a clean material design, history log, scientific functions, and dark/light theme support. Optimized for performance on all Android versions.",
-    version: "v1.2.0",
-    size: "3.4 MB",
+    name: "Simple Calculator",
+    icon: "assets/CalculatorAppIcon.png",
+    tagline: "A clean calculator app built while learning Android",
+    description: "A simple Android calculator app made with Kotlin and Android Studio. It focuses on a clean UI, dark/light theme work, and practical learning instead of overclaiming advanced features.",
+    version: "v1.1",
+    size: "1.03 MB",
     minSdk: "Android 6.0+",
-    updated: "Apr 2025",
-    // Replace with your actual GitHub APK release URL
-    downloadUrl: "https://github.com/YOUR_USERNAME/kotlin-calc/releases/download/v1.2.0/calculator.apk",
+    updated: "May 2026",
+    // Replace this with your real APK release link when you upload the APK.
+    downloadUrl: "https://github.com/dev718-code/SimpleCalculator-Android/releases/download/v1.1/Simple-Calculator-v1.1.apk",
     screenshots: [
-      { label: "Home Screen", emoji: "🏠" },
-      { label: "Scientific Mode", emoji: "🔬" },
-      { label: "History Log", emoji: "📋" },
-      { label: "Dark Theme", emoji: "🌙" },
+      { label: "Dark Theme", image: "assets/screenshots/Sc1.jpg"},
+      { label: "Light Theme", image: "assets/screenshots/Sc2.jpg"},
     ],
     features: [
-      "Basic & scientific operations",
-      "Calculation history",
-      "Dark & light theme",
-      "Copy result to clipboard",
-      "Smooth animations",
-      "Offline — no internet needed",
+      "Basic calculator operations",
+      "Dark theme and light theme",
+      "Custom old-money green/beige theme",
+      "Clean Android UI",
+      "Built as a learning project",
+      "Made with Kotlin and Android Studio",
     ],
-    badge: "Utility",
-    accentColor: "#00e5ff",
+    badge: "Android Project",
+    accentColor: "#b8a46a",
   },
-  // ─── ADD MORE APPS BELOW ──────────────────────────
-  // {
-  //   id: "todo",
-  //   name: "My Todo App",
-  //   icon: "✅",
-  //   tagline: "Simple & elegant task manager",
-  //   description: "...",
-  //   version: "v1.0.0",
-  //   size: "5.1 MB",
-  //   minSdk: "Android 7.0+",
-  //   updated: "Mar 2025",
-  //   downloadUrl: "https://github.com/YOUR_USERNAME/todo-app/releases/download/v1.0.0/todo.apk",
-  //   screenshots: [
-  //     { label: "Task List", emoji: "📝" },
-  //     { label: "Add Task", emoji: "➕" },
-  //   ],
-  //   features: ["Add/edit tasks", "Mark complete", "Due dates", "Categories"],
-  //   badge: "Productivity",
-  //   accentColor: "#10b981",
-  // },
 ];
 
 // ─── YOUR INFO (Edit this!) ────────────────────────
 const PROFILE = {
-  name: "Your Name",
-  role: "Android Developer",
-  bio: "I'm a passionate Android developer building native apps with Kotlin and Android Studio. I love crafting clean, fast, and beautiful mobile experiences.",
-  location: "Your City, Country",
-  github: "https://github.com/YOUR_USERNAME",
-  email: "your@email.com",
-  linkedin: "https://linkedin.com/in/YOUR_USERNAME",
-  // Education / experience timeline
+  name: "Debasish Marndi",
+  role: "BCA Student • Learning Android Development",
+  bio: "I'm a BCA student learning programming and Android development. Right now I am building small practical projects with Kotlin, Android Studio, HTML, CSS, and JavaScript while improving step by step.",
+  location: "India",
+  github: "https://github.com/dev718-code",
+  email: "debasishmarndi718@gmail.com",
+  linkedin: "https://www.linkedin.com/in/debasish-marndi-a39b07407/",
   timeline: [
-    { year: "2024–Now", title: "Android Developer", desc: "Building native Android apps with Kotlin, Jetpack Compose, and MVVM architecture." },
-    { year: "2023", title: "Learned Kotlin", desc: "Deep-dived into Kotlin fundamentals, coroutines, and Android SDK." },
-    { year: "2022", title: "Started Programming", desc: "Began with Java and OOP fundamentals, then moved to mobile development." },
+    { year: "2026", title: "Started Android Development", desc: "Building a calculator app using Kotlin and Android Studio." },
+    { year: "2026", title: "Hosted My Portfolio", desc: "Published this portfolio website using GitHub Pages." },
+    { year: "Now", title: "Learning & Building", desc: "Practicing HTML, CSS, JavaScript, Java, Kotlin, and GitHub through real projects." },
   ],
 };
 
@@ -77,30 +50,31 @@ const SKILLS = [
     category: "Languages",
     icon: "💻",
     bars: [
-      { name: "Kotlin", level: 85 },
-      { name: "Java", level: 70 },
-      { name: "XML (Layouts)", level: 80 },
-      { name: "SQL (Room DB)", level: 65 },
+      { name: "HTML", level: 50 },
+      { name: "CSS", level: 40 },
+      { name: "JavaScript", level: 40 },
+      { name: "Java", level: 40 },
+      { name: "Kotlin", level: 25 },
     ],
   },
   {
     category: "Android",
     icon: "🤖",
     bars: [
-      { name: "Android SDK", level: 80 },
-      { name: "Jetpack Compose", level: 60 },
-      { name: "MVVM Architecture", level: 70 },
-      { name: "Coroutines / Flow", level: 65 },
+      { name: "Android Studio", level: 40 },
+      { name: "Kotlin Basics", level: 25 },
+      { name: "Jetpack Compose", level: 30 },
+      { name: "App UI Building", level: 35 },
     ],
   },
   {
     category: "Tools",
     icon: "🛠️",
-    tags: ["Android Studio", "Git & GitHub", "Gradle", "Figma", "Firebase", "Postman", "ADB", "Logcat"],
+    tags: ["GitHub", "GitHub Pages", "Android Studio", "VS Code", "Photopea", "Chrome DevTools"],
   },
   {
-    category: "Libraries",
-    icon: "📦",
-    tags: ["Retrofit", "Room", "Glide / Coil", "Dagger Hilt", "Navigation Component", "LiveData", "ViewModel", "DataStore"],
+    category: "Currently Learning",
+    icon: "📚",
+    tags: ["Kotlin", "Android Development", "Jetpack Compose", "Clean UI", "Responsive Web Design"],
   },
 ];

@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>APK Showcase — Android Developer Portfolio</title>
-  <meta name="description" content="Download free Android apps built with Kotlin." />
+  <title>Debasish Marndi — Portfolio</title>
+  <meta name="description" content="Debasish Marndi portfolio website showcasing learning projects, Android apps, and web development work." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
 <!-- ─── NAV ──────────────────────────────────────── -->
 <nav>
-  <a href="#" class="nav-logo" onclick="navigate('apps'); return false;">dev<span>.apk</span></a>
+  <a href="#" class="nav-logo" onclick="navigate('apps'); return false;">Home</a>
   <ul class="nav-links" id="navLinks">
-    <li><a href="#" data-page="apps"    class="active">Apps</a></li>
+    <li><a href="#" data-page="apps" class="active">Apps</a></li>
     <li><a href="#" data-page="skills">Skills</a></li>
     <li><a href="#" data-page="about">About</a></li>
     <li><a href="#" data-page="contact">Contact</a></li>
@@ -23,16 +23,14 @@
   </button>
 </nav>
 
-<!-- ══════════════════════════════════════════════ -->
-<!--  PAGE: APPS                                    -->
-<!-- ══════════════════════════════════════════════ -->
+<!-- PAGE: APPS -->
 <div id="page-apps" class="page active">
   <div class="hero">
     <div class="hero-grid-bg"></div>
     <div class="hero-glow"></div>
-    <div class="hero-tag">Open Source · Free APKs</div>
-    <h1>Android Apps<br/>Built with <em>Kotlin</em></h1>
-    <p class="hero-sub">Browse, explore screenshots, and download APKs directly — no sign-up, no redirects, just tap download.</p>
+    <div class="hero-tag">Portfolio · Learning Projects</div>
+    <h1>Projects Built<br/>While <em>Learning</em></h1>
+    <p class="hero-sub">A portfolio for my learning projects, starting with my Android calculator app and more projects coming soon.</p>
   </div>
 
   <section class="section">
@@ -42,26 +40,24 @@
   </section>
 
   <footer>
-    Built with ❤️ using Kotlin &amp; Android Studio &nbsp;·&nbsp;
+    Built with ❤️ using HTML, CSS, JavaScript, Kotlin &amp; Android Studio &nbsp;·&nbsp;
     <a href="#" onclick="navigate('contact'); return false;">Get in touch</a>
   </footer>
 </div>
 
-<!-- ══════════════════════════════════════════════ -->
-<!--  PAGE: SKILLS                                  -->
-<!-- ══════════════════════════════════════════════ -->
+<!-- PAGE: SKILLS -->
 <div id="page-skills" class="page">
   <div class="hero">
     <div class="hero-grid-bg"></div>
     <div class="hero-glow"></div>
-    <div class="hero-tag">Tech Stack &amp; Expertise</div>
+    <div class="hero-tag">Tech Stack &amp; Learning</div>
     <h1>My <em>Skills</em> &amp;<br/>Knowledge</h1>
-    <p class="hero-sub">The tools, languages, and frameworks I work with to build Android apps.</p>
+    <p class="hero-sub">The tools and languages I am learning and using in my projects.</p>
   </div>
 
   <section class="section">
     <div class="section-title">Technical <span>Skills</span></div>
-    <div class="section-sub">// Languages, frameworks, and tools I use daily</div>
+    <div class="section-sub">// Honest skills — learning, practicing, and improving</div>
     <div class="skills-layout" id="skillsGrid"></div>
   </section>
 
@@ -71,9 +67,7 @@
   </footer>
 </div>
 
-<!-- ══════════════════════════════════════════════ -->
-<!--  PAGE: ABOUT                                   -->
-<!-- ══════════════════════════════════════════════ -->
+<!-- PAGE: ABOUT -->
 <div id="page-about" class="page">
   <div class="hero">
     <div class="hero-grid-bg"></div>
@@ -85,8 +79,6 @@
 
   <section class="section">
     <div class="about-layout">
-
-      <!-- Sidebar card -->
       <aside>
         <div class="about-card">
           <div class="avatar-ring">
@@ -109,9 +101,7 @@
         </div>
       </aside>
 
-      <!-- Content blocks -->
       <div class="about-content-blocks">
-
         <div class="content-block">
           <h3>// About</h3>
           <p id="aboutBio">Loading...</p>
@@ -124,9 +114,8 @@
 
         <div class="content-block">
           <h3>// What I Build</h3>
-          <p>I focus on native Android development using Kotlin — crafting apps with clean architecture (MVVM), smooth UX, and real-world features. Every app in this portfolio is open source and available on GitHub.</p>
+          <p>I am currently focusing on practical projects: Android apps with Kotlin and clean portfolio websites with HTML, CSS, and JavaScript. I prefer showing real progress instead of bluffing advanced skills.</p>
         </div>
-
       </div>
     </div>
   </section>
@@ -138,22 +127,18 @@
   </footer>
 </div>
 
-<!-- ══════════════════════════════════════════════ -->
-<!--  PAGE: CONTACT                                 -->
-<!-- ══════════════════════════════════════════════ -->
+<!-- PAGE: CONTACT -->
 <div id="page-contact" class="page">
   <div class="hero">
     <div class="hero-grid-bg"></div>
     <div class="hero-glow"></div>
     <div class="hero-tag">Let's Talk</div>
     <h1>Get in <em>Touch</em></h1>
-    <p class="hero-sub">Have a bug report, feature request, or just want to say hi? Drop me a message.</p>
+    <p class="hero-sub">Want to connect, review my project, or share feedback? Here are my links.</p>
   </div>
 
   <section class="section">
     <div class="contact-layout">
-
-      <!-- Info sidebar -->
       <aside>
         <div class="contact-info-card">
           <h3>Say Hello 👋</h3>
@@ -169,12 +154,23 @@
                 </a>
               </div>
             </div>
+
             <div class="contact-method">
               <div class="cm-icon">🐙</div>
               <div>
                 <span class="cm-label">GitHub</span>
                 <a class="cm-value" id="contactGithubLink" href="#" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">
                   <span id="contactGithub">loading...</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="cm-icon">💼</div>
+              <div>
+                <span class="cm-label">LinkedIn</span>
+                <a class="cm-value" id="contactLinkedinLink" href="#" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">
+                  <span id="contactLinkedin">add-your-linkedin</span>
                 </a>
               </div>
             </div>
@@ -187,23 +183,31 @@
         </div>
       </aside>
 
-      <!-- Form -->
       <div>
         <div class="form-card">
           <h3>// Send a Message</h3>
 
-          <form id="contactForm">
+          <form id="contactForm" action="https://formspree.io/f/xdabzkqz" method="POST">
+
             <div class="form-group">
               <label class="form-label" for="fieldName">Your Name</label>
-              <input class="form-input" id="fieldName" type="text" placeholder="John Doe" required />
+
+              <!-- ✅ CHANGED: Added name="name" -->
+              <input class="form-input" id="fieldName" name="name" type="text" placeholder="Your Name" required />
             </div>
+
             <div class="form-group">
               <label class="form-label" for="fieldEmail">Email Address</label>
-              <input class="form-input" id="fieldEmail" type="email" placeholder="john@example.com" required />
+
+              <!-- ✅ CHANGED: Added name="email" -->
+              <input class="form-input" id="fieldEmail" name="email" type="email" placeholder="john@example.com" required />
             </div>
+
             <div class="form-group">
               <label class="form-label" for="fieldSubject">Subject</label>
-              <select class="form-select form-input" id="fieldSubject">
+
+              <!-- ✅ CHANGED: Added name="subject" -->
+              <select class="form-select form-input" id="fieldSubject" name="subject">
                 <option value="">— Select a topic —</option>
                 <option value="bug">🐛 Bug Report</option>
                 <option value="feature">💡 Feature Request</option>
@@ -212,10 +216,14 @@
                 <option value="other">📌 Other</option>
               </select>
             </div>
+
             <div class="form-group">
               <label class="form-label" for="fieldMsg">Message</label>
-              <textarea class="form-textarea" id="fieldMsg" placeholder="Tell me what you think, what you need, or just say hi..." required></textarea>
+
+              <!-- ✅ CHANGED: Added name="message" -->
+              <textarea class="form-textarea" id="fieldMsg" name="message" placeholder="Tell me what you think, what you need, or just say hi..." required></textarea>
             </div>
+
             <button class="btn-submit" type="submit">Send Message →</button>
           </form>
 
@@ -227,12 +235,9 @@
         </div>
 
         <p style="font-size:0.72rem;color:var(--text-muted);margin-top:0.75rem;line-height:1.7;">
-          💡 <strong style="color:var(--text)">Tip:</strong> To enable real email delivery, connect this form to
-          <a href="https://formspree.io" target="_blank" style="color:var(--accent)">Formspree</a> or
-          <a href="https://www.emailjs.com" target="_blank" style="color:var(--accent)">EmailJS</a> — both are free for personal use.
+          💡 <strong style="color:var(--text)">Tip:</strong> This form is connected using Formspree.
         </p>
       </div>
-
     </div>
   </section>
 
@@ -241,7 +246,7 @@
   </footer>
 </div>
 
-<!-- ─── APP DETAIL MODAL ───────────────────────── -->
+<!-- APP DETAIL MODAL -->
 <div class="modal-overlay" id="modalOverlay">
   <div class="modal">
     <div class="modal-header">
@@ -252,32 +257,29 @@
       </div>
       <button class="modal-close" id="modalCloseBtn" aria-label="Close">✕</button>
     </div>
-    <div class="modal-body">
 
-      <!-- Meta info -->
+    <div class="modal-body">
       <div class="app-meta" id="modalMeta"></div>
 
-      <!-- Screenshots -->
       <div class="screenshots-label">Screenshots</div>
       <div class="screenshots-strip" id="modalScreenshots"></div>
 
-      <!-- Features -->
       <div class="screenshots-label" style="margin-bottom:0.75rem">Features</div>
       <div class="features-grid" id="modalFeatures"></div>
 
-      <!-- Download CTA -->
       <a class="btn-download" id="modalDownload" href="#" target="_blank" rel="noopener" download>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
         </svg>
         Download APK
       </a>
-
     </div>
   </div>
 </div>
 
-<!-- ─── SCRIPTS ────────────────────────────────── -->
+<!-- SCRIPTS -->
 <script src="data.js"></script>
 <script src="app.js"></script>
 </body>

@@ -916,3 +916,18 @@ footer a { color: var(--accent); text-decoration: none; }
   .contact-info-card { position: static; }
   .features-grid { grid-template-columns: 1fr; }
 }
+
+/* ─── IMAGE ICON SUPPORT ───────────────────────── */
+.app-icon-img,
+.modal-icon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.app-icon-large {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
